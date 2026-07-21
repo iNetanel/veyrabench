@@ -1,0 +1,5 @@
+# VeyraBench — Python dependencies (pinned versions)
+# Tested on Python 3.12
+openai==2.45.0
+pandas==3.0.3
+tiktoken==0.13.0

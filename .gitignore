@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+
+# Dev environment
+.devcontainer/
+
+# OS junk
+.DS_Store
+
+# Internal-only files (never public)
+config.json
+
+# arXiv submission bundles / packaged archives (built locally, not part of the repo)
+*.tar.gz
+
+# The paper itself lives on arXiv, not in this repo
+paper/

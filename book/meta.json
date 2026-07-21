@@ -1,0 +1,95 @@
+{
+  "n_entities": 8780,
+  "rungs": {
+    "2k": {
+      "entities": 34,
+      "chars": {
+        "markdown": 5683,
+        "plain": 4729,
+        "prose": 6894,
+        "table": 6601
+      },
+      "est_tokens": {
+        "markdown": 1828,
+        "plain": 1453,
+        "prose": 1782,
+        "table": 1987
+      }
+    },
+    "16k": {
+      "entities": 274,
+      "chars": {
+        "markdown": 45415,
+        "plain": 37741,
+        "prose": 54950,
+        "table": 52813
+      },
+      "est_tokens": {
+        "markdown": 14679,
+        "plain": 11664,
+        "prose": 14247,
+        "table": 15958
+      }
+    },
+    "64k": {
+      "entities": 1097,
+      "chars": {
+        "markdown": 181668,
+        "plain": 150950,
+        "prose": 219750,
+        "table": 211287
+      },
+      "est_tokens": {
+        "markdown": 58863,
+        "plain": 46795,
+        "prose": 57130,
+        "table": 63983
+      }
+    },
+    "128k": {
+      "entities": 2194,
+      "chars": {
+        "markdown": 363241,
+        "plain": 301807,
+        "prose": 439350,
+        "table": 422479
+      },
+      "est_tokens": {
+        "markdown": 117722,
+        "plain": 93587,
+        "prose": 114256,
+        "table": 127961
+      }
+    },
+    "256k": {
+      "entities": 4388,
+      "chars": {
+        "markdown": 726349,
+        "plain": 603483,
+        "prose": 878492,
+        "table": 844825
+      },
+      "est_tokens": {
+        "markdown": 235509,
+        "plain": 187240,
+        "prose": 228546,
+        "table": 255987
+      }
+    },
+    "512k": {
+      "entities": 8779,
+      "chars": {
+        "markdown": 1453361,
+        "plain": 1207547,
+        "prose": 1757704,
+        "table": 1690394
+      },
+      "est_tokens": {
+        "markdown": 471016,
+        "plain": 374446,
+        "prose": 457079,
+        "table": 511985
+      }
+    }
+  }
+}

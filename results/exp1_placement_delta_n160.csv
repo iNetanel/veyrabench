@@ -1,0 +1,6 @@
+model,system_adherence_n160,system_ci_lo,system_ci_hi,user_adherence_n160,user_ci_lo,user_ci_hi,delta_sys_minus_user,ci_overlap,total_checks_per_arm
+claude-haiku,0.6832,0.6751,0.6912,0.7488,0.7412,0.7562,-0.0655,no,12800
+gemini-flash,0.6791,0.671,0.6872,0.5924,0.5839,0.6009,0.0867,no,12800
+qwen-27b,0.8782,0.8724,0.8838,0.8603,0.8542,0.8662,0.0179,no,12800
+qwen-35b,0.7923,0.7852,0.7992,0.843,0.8366,0.8492,-0.0507,no,12800
+sonnet-5,0.7746,0.7673,0.7818,0.7834,0.7761,0.7904,-0.0087,yes,12800

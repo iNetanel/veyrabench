@@ -1,0 +1,93 @@
+{
+  "_comment": "Template config for benchmark.py. This file defines the model roster and sampling parameters used by both experiments (instruction-following decay and the Book of Veyra hallucination benchmark). To use it: copy this file to config.json, replace the placeholder base_url values below with your own Anthropic-compatible gateway and Ollama (or other OpenAI-compatible) host, and set the two environment variables named by api_key_env (AI_API_KEY, OLLAMA_API_KEY) before running any `run`/`diagcache` command. See REPRODUCING.md for the full reproduction walkthrough and PROJECT_PLAN.md for the methodology behind these parameter values (in particular the per-model token_multiplier context-fit correction).",
+   "_setup_instructions": "1) cp config.example.json config.json  2) Replace every YOUR-...-HOST placeholder base_url below with your real gateway/Ollama host  3) export AI_API_KEY=... and export OLLAMA_API_KEY=... (or set api_key_env/api_key per model as needed)  4) Fill in real model ids where marked FILL_ME  5) Smoke-test with --limit 5 before a full run.",
+  "temperature": null,
+  "repeats": 3,
+  "max_tokens_exp1": 4096,
+  "max_tokens_exp2": 200,
+  "request_timeout": 300,
+  "retries": 4,
+  "sleep_between_calls": 5,
+  "sleep_between_calls_min": 1,
+  "sleep_between_calls_max": 20,
+  "models": [
+    {
+      "name": "sonnet-5",
+      "api": "anthropic",
+      "base_url": "https://YOUR-ANTHROPIC-GATEWAY-HOST/anthropic/v1",
+      "api_key_env": "AI_API_KEY",
+      "api_key": null,
+      "headers": {
+        "Accept-Encoding": "identity"
+      },
+      "model": "claude-sonnet-5",
+      "max_context_tokens": 1000000,
+      "token_multiplier": 1.6,
+      "thinking": {
+        "type": "disabled"
+      }
+    },
+    {
+      "name": "claude-haiku",
+      "api": "anthropic",
+      "base_url": "https://YOUR-ANTHROPIC-GATEWAY-HOST/anthropic/v1",
+      "api_key_env": "AI_API_KEY",
+      "api_key": null,
+      "headers": {
+        "Accept-Encoding": "identity"
+      },
+      "model": "claude-haiku-4-5",
+      "max_context_tokens": 200000,
+      "token_multiplier": 1.6
+    },
+    {
+      "name": "gemini-flash",
+      "api": "openai",
+      "base_url": "https://YOUR-OPENAI-COMPATIBLE-GATEWAY-HOST/v1",
+      "api_key_env": "AI_API_KEY",
+      "api_key": null,
+      "headers": {
+        "Accept-Encoding": "identity"
+      },
+      "model": "gemini-3.5-flash",
+      "max_context_tokens": 1000000,
+      "token_multiplier": 1.1
+    },
+    {
+      "name": "qwen-27b",
+      "api": "openai",
+      "base_url": "http://YOUR-OLLAMA-HOST:11434/v1",
+      "api_key_env": "OLLAMA_API_KEY",
+      "api_key": null,
+      "headers": {
+        "Accept-Encoding": "identity"
+      },
+      "model": "qwen_27b",
+      "max_context_tokens": 220000,
+      "token_multiplier": 1.6,
+      "extra_body": {
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      }
+    },
+    {
+      "name": "qwen-35b",
+      "api": "openai",
+      "base_url": "http://YOUR-OLLAMA-HOST:11434/v1",
+      "api_key_env": "OLLAMA_API_KEY",
+      "api_key": null,
+      "headers": {
+        "Accept-Encoding": "identity"
+      },
+      "model": "qwen_35b",
+      "max_context_tokens": 180000,
+      "token_multiplier": 1.6,
+      "extra_body": {
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      }
+    }
+  ]
+}

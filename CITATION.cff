@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+# TODO: update on publication (add arXiv ID, DOI, and update message)
+title: "VeyraBench: A Benchmark for Format, Scale, and Context Length Effects on LLM Instruction Adherence and Hallucination"
+authors:
+  - family-names: Eliav
+    given-names: Netanel
+    affiliation: "Machine Human Intelligence Lab (MHIL)"
+    email: inetanel@me.com
+    # TODO: add ORCID if available
+date-released: 2026-07-19
+message: "This work is currently under review. A full citation (arXiv ID, DOI) will be added here upon publication. In the meantime, please cite the repository directly."
+license: MIT
+# Code (benchmark.py) is MIT-licensed; generated data (book/, cases/, results/) is CC-BY-4.0
+type: software
+repository-code: "https://gitlab.com/iNetanel/veyrabench"
+url: "https://gitlab.com/iNetanel/veyrabench"
